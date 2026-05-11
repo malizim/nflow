@@ -19,6 +19,7 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <swagger.ui.version>5.17.14</swagger.ui.version>
+    <skip.swagger.ui.download>false</skip.swagger.ui.download>
   </properties>
   <build>
     <plugins>
@@ -33,6 +34,7 @@
               <goal>wget</goal>
             </goals>
             <configuration>
+              <skip>${skip.swagger.ui.download}</skip>
               <url>https://github.com/swagger-api/swagger-ui/archive/v${swagger.ui.version}.tar.gz</url>
               <unpack>true</unpack>
               <sha256>d6aac808d1991a1a8a50dfc35f57bca6fb2d36d8baccdf7542b06685f9f88303</sha256>
